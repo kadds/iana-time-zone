@@ -68,6 +68,7 @@ mod ffi_utils;
     all(target_arch = "wasm32", target_os = "wasi"),
     path = "tz_wasm32_wasi.rs"
 )]
+#[cfg_attr(target_os = "naos", path = "tz_naos.rs")]
 mod platform;
 
 /// Error types
